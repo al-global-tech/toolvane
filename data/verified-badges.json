@@ -2,21 +2,26 @@
   "cutpath": {
     "verified": true,
     "source": "website",
-    "checked_at": "2026-12-24"
+    "checked_at": "2026-12-27"
   },
   "seotyde": {
     "verified": true,
     "source": "website",
-    "checked_at": "2026-12-24"
+    "checked_at": "2026-12-27"
+  },
+  "stencil-maker-with-bridges": {
+    "verified": true,
+    "source": "website",
+    "checked_at": "2026-12-27"
   },
   "svg-to-dxf-for-silhouette": {
     "verified": true,
     "source": "website",
-    "checked_at": "2026-12-24"
+    "checked_at": "2026-12-27"
   },
   "toolsaid-typing": {
     "verified": true,
     "source": "website",
-    "checked_at": "2026-12-24"
+    "checked_at": "2026-12-27"
   }
 }
